@@ -1,0 +1,62 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #5D3FD3;
+}
+
+#report-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.trait-box {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+.trait-box:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.trait-box h2 {
+    margin-top: 0;
+    color: #5D3FD3;
+}
+
+.risk-score {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.risk-category {
+    font-size: 1em;
+    color: #666;
+}
+
+.genotypes {
+    display: none;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.genotypes p {
+    margin: 5px 0;
+}
